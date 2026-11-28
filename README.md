@@ -1,7 +1,7 @@
 # Diagnóstico del consumo eléctrico con lógica difusa
 
 Proyecto A de Inteligencia Artificial (TecNM, Campus Culiacán).
-Equipo: [NOMBRE 1], [NOMBRE 2], [NOMBRE 3]
+Equipo: [Ulises Navarro Mejia], [Eduardo Agustin Aguirre Grijalva]
 
 La aplicación pronostica con **Chronos-Bolt Tiny** el consumo agregado de los electrodomésticos para los siguientes 10 minutos (P10, P50 y P90). Lo compara con el consumo habitual de la misma franja y le asigna una **prioridad de revisión de 0 a 100** con un sistema difuso **Sugeno de orden cero**. Además, evalúa recomendaciones de ahorro tomadas de publicaciones de la **CFE** a partir de los datos que reporta el usuario sobre sus aparatos.
 
