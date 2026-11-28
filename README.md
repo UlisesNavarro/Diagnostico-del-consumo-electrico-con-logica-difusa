@@ -9,10 +9,10 @@ La aplicación pronostica con **Chronos-Bolt Tiny** el consumo agregado de los e
 
 | Archivo | Qué es |
 |---|---|
-| `diagnostico_consumo_difuso.ipynb` | Notebook con toda la solución (pronóstico, sistema difuso, reglas CFE, pruebas H1–H3 y C1–C6, configuraciones adicionales) |
+| `diagnostico_consumo_difuso.ipynb` | Notebook con toda la solución (pronóstico, sistema difuso, reglas CFE, pruebas H1–H3 y C1–C6) |
 | `requirements.txt` | Dependencias |
-| `figuras/` | Gráficas que genera el notebook (se crea al ejecutarlo) |
-| `resultados/` | Tablas CSV de cada prueba (se crea al ejecutarlo) |
+| `figuras/` | Gráficas que genera el notebook |
+| `resultados/` | Tablas CSV de cada prueba |
 
 ## Ejecución local
 
