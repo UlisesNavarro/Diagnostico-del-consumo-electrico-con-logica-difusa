@@ -1,0 +1,8 @@
+chronos-forecasting>=1.5,<3
+torch
+pandas
+numpy
+matplotlib
+datasets
+huggingface_hub
+jupyter
