@@ -1,0 +1,1 @@
+# Diagnostico-del-consumo-electrico-con-logica-difusa
